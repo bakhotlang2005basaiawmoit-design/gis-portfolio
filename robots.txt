@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bakhotlang2005basaiawmoit-design.github.io/gis-portfolio/sitemap.xml
